@@ -1,0 +1,1 @@
+#### &COPY; 2020 by HD Software, an imprint of Ablaze LLC. All relevant rights reserved.
